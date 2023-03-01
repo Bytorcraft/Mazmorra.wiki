@@ -2,7 +2,7 @@
 
 A continuación se hablarán y describirán los siguientes temas:
   * [Requisitos hardware y software](https://github.com/Bytorcraft/Mazmorra/wiki/Requisitos-hardware-y-software).
-  * Guía de instalación del software necesario para ejecutar la aplicación.
+  * [Guía de instalación del software necesario para ejecutar la aplicación](https://github.com/Bytorcraft/Mazmorra/wiki/Gu%C3%ADa-de-instalaci%C3%B3n-del-software).
   * Imagen clara del interfaz gráfico y descripción inicial de todos sus componentes.
   * Descripción de los menús.
   * Descripción de cómo comenzar y terminar el juego en cualquier momento.
