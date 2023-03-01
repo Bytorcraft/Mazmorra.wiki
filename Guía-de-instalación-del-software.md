@@ -12,4 +12,7 @@ Os dejamos la guía de instalación oficial por si necesitáis más ayuda en su 
 
 ## IMPORTANTE! Anaconda prompt
 Este es un paso importantísimo, si queremos que de verdad funcione el juego, necesitaremos abrir **Anaconda Prompt** (se ha descargado a la vez que anaconda), una vez abierto, tendremos que instalar **pyqt6** para el correcto funcionamiento del juego:
-> `pip install Pyqt6`
+> `pip install Pyqt6` <p>
+
+# Ultimo paso:
+[Descargar](https://github.com/Bytorcraft/Mazmorra) los 3 ficheros de la mazmorra, ponerlos en una carpeta, por ejemplo en documentos, abrir el Visual Studio Code, hacer click arriba a la izquierda en **Archivo**, luego Abrir carpeta y selecionamos la que acabamos de crear con los 3 archivos descargados.
