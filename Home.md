@@ -1,7 +1,7 @@
 # Welcome to the Mazmorra wiki! 
 
 A continuación se hablarán y describirán los siguientes temas:
-  * Requisitos hardware y software.
+  * [Requisitos hardware y software](https://github.com/Bytorcraft/Mazmorra/wiki/Requisitos-hardware-y-software).
   * Guía de instalación del software necesario para ejecutar la aplicación.
   * Imagen clara del interfaz gráfico y descripción inicial de todos sus componentes.
   * Descripción de los menús.
