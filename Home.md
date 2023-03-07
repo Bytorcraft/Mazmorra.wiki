@@ -1,4 +1,4 @@
-# Welcome to the Mazmorra wiki! 
+# Bienvenidos a la Mazmorra de Minaya! 
 
 A continuación se va hablar y describir los siguientes temas:
   * [Requisitos hardware y software](https://github.com/Bytorcraft/Mazmorra/wiki/Requisitos-hardware-y-software).
