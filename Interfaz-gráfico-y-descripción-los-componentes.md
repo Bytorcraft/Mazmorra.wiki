@@ -1,6 +1,6 @@
 # Interfaz gráfico:
 [![Image.png](https://i.postimg.cc/bYZtcpRZ/Image.png)](https://postimg.cc/8sV5L89G)<p>
-Nada más ejecutar el archivo **Mazmorra_Minaya_MAIN**, nos aparece la interfaz de arriba, si pulsamos el botón **1**, se iniciar el juego, y al pulsar el botón **Menu**, en todo momento nos dejará salir y si le seleccionamos **Ayuda**, nos aparece un pequeño pop-up explicativo del juego.
+Nada más ejecutar el archivo **Mazmorra_Minaya_MAIN**, nos aparece la interfaz de arriba, si pulsamos el botón **1**, se iniciar el juego, y al pulsar el **Menu**, en todo momento nos dejará salir y si le seleccionamos **Ayuda**, nos aparece un pequeño pop-up explicativo del juego.
 
 ## ¿Qué nos podemos esperar?
 [![Image2.png](https://i.postimg.cc/Z5HQk8TF/Image2.png)](https://postimg.cc/xXk5MbNc)<p>
