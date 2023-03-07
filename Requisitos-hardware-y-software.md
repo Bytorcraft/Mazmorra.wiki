@@ -1,8 +1,8 @@
 # Requisitos Hardware:
-En principio al ser un juego tan sumamente básico, podrá correr en cualquier Hardware.
+El programa se ha ejecutado en un PC con Windows 10, un I7-6700 y 16 GB de RAM .
 # Requisitos Software:
-Aquí si que es necesario tener instaladas las siguientes aplicaciones para el correcto funcionamiento del juego:
+Aquí si que es necesario tener instaladas las siguientes aplicaciones:
 * Visual Studio Code.
 * Anaconda (entorno de Python).
 ***
-En la siguiente pagina se explicará de **donde descargar** y **como instalar** ambos programas.
+En la siguiente pagina se va a explicar de **dónde descargar** y **cómo instalar** ambos programas.
