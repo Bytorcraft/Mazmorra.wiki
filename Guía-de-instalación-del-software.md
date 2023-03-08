@@ -1,5 +1,5 @@
 # Instalación de Anaconda:
-Como en el anterior punto, lo primero será [descargarlo](https://www.anaconda.com/products/distribution#Downloads), y como anteriormente, teniendo en cuenta el Sistema Operativo en cada caso.<p>
+Link de [descarga](https://www.anaconda.com/products/distribution#Downloads), teniendo en cuenta el Sistema Operativo en cada caso.<p>
 Os dejamos la guía de instalación oficial por si necesitáis más ayuda en su [instalación](https://docs.anaconda.com/anaconda/install/windows/), seleccionar el Sistema Operativo que se use.
 
 # IMPORTANTE! Anaconda prompt
