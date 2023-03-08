@@ -1,7 +1,3 @@
-# Instalación de Visual Studio Code:
-Lo primero que haremos será [descargarlo](https://code.visualstudio.com/download) desde la web oficial (según nuestro Sistema Operativo).
-<p>Una vez descargado ya solo necesitaremos ir dando siguiente hasta tenerlo instalado, teniendo en cuenta únicamente en que disco se quiere instalar el programa.
-
 # Instalación de Anaconda:
 Como en el anterior punto, lo primero será [descargarlo](https://www.anaconda.com/products/distribution#Downloads), y como anteriormente, teniendo en cuenta el Sistema Operativo en cada caso.<p>
 Os dejamos la guía de instalación oficial por si necesitáis más ayuda en su [instalación](https://docs.anaconda.com/anaconda/install/windows/), seleccionar el Sistema Operativo que se use.
@@ -11,8 +7,14 @@ Este es el paso más importante, si queremos que de verdad funcione el juego, ne
 > `pip install Pyqt6` <p>
 
 # Ultimo paso:
-[Descargar](https://github.com/Bytorcraft/Mazmorra) los 3 ficheros de la mazmorra, ponerlos en una carpeta, por ejemplo en documentos, abrir el Visual Studio Code, hacer click arriba a la izquierda en **Archivo**, luego Abrir carpeta y selecionamos la que acabamos de crear con los 3 archivos descargados.<p>
+[Descargar](https://github.com/Bytorcraft/Mazmorra) los 3 ficheros de la mazmorra, ponerlos en una carpeta, por ejemplo en documentos.<p>
 
-Para ejecutar el archivo, abriremos Anaconda Prompt.
+Abrir el explorador de archivos, ir a la carpeta con los 3 archivos y copiar la ruta: <P>
 
+[![Image-001.png](https://i.postimg.cc/ZnKHHGX0/Image-001.png)](https://postimg.cc/62gC5mWN)<p>
 
+Para ejecutar el archivo, se deberá abrir Anaconda Prompt y poner
+> `cd +ruta` <p>
+
+Hecho esto, debes ejecutar el archivo:
+> `python Mazmorra_Minaya_MAIN.py`
